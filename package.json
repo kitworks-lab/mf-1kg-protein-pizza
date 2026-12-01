@@ -1,0 +1,13 @@
+{
+  "name": "mf-1kg-protein-pizza",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test --test-isolation=none test/entry.test.ts"
+  }
+}
